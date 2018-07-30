@@ -9,6 +9,7 @@
     * Part-of-Speech
   * Wikipedia's Lists
 * Evaluation
+  * Testing
 * Further Considerations
 
 [home]: WikiOnto
