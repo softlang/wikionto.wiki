@@ -1,5 +1,6 @@
 # WikiOnto
 * [How to use][htu]
+* [Seeds][seed]
 * Indicators
   * [Categories][cat]
   * [URL Pattern][up]
@@ -14,6 +15,7 @@
 
 [home]: WikiOnto
 [htu]: How-to-Use
+[seed]: Seeds
 [cat]: Categories
 [up]: URL-Pattern
 [inf]: Infoboxes
