@@ -1,5 +1,5 @@
 # WikiOnto
-* How to use
+* [How to use][htu]
 * Indicators
   * Categories
   * URL Pattern
