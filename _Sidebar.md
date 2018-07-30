@@ -13,4 +13,4 @@
 * Further Considerations
 
 [home]: WikiOnto
-[htu]: How to Use
+[htu]: How-to-Use
