@@ -1,0 +1,1 @@
+# Indication by Part-of-Speech Pattern
