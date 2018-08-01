@@ -5,12 +5,15 @@ The indicator that relies on infobox template references is the most reliable in
 * The negative set contains all template names that do not appear in an article with software language knowledge.
 * The maybe set does not give a clear indication as names might appear in articles with software language knowledge and in articles without software language knowledge.
 
+### Positive Infobox Template References
+
 The positive infobox template references are:
 * programming language 
     * See [Java](https://en.wikipedia.org/wiki/Java_(programming_language))
 * file format
     * See [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)
 
+### Distinguishing between Maybe Negative and Definite Negative
 The set of non-positive infobox template references is much larger. We explored all articles up to a depth of 8 under our chosen root categories and found 684 infobox template references that are not positive. We save each template reference together with its article names where they appear at https://github.com/softlang/wikionto/blob/master/data/seed_neg_pre.json .
 
 For each non-positive infobox template reference, we pick a single random article and manually classify it as providing software language knowledge or not. This manual annotation is persisted at https://github.com/softlang/wikionto/blob/master/data/seed_neg.json
