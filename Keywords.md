@@ -16,4 +16,6 @@ Later, we added a keyword exploration for the whole article set under the identi
 * 'unit', 18197
 * 'languag', 17325
 
+See https://github.com/softlang/wikionto/blob/master/src/data/explore/all_nouns.py for reproduction.
+
 ## Indication
