@@ -12,6 +12,7 @@
 * Evaluation
   * [Testing][test]
 * [Further Considerations][fc]
+* [Technical Considerations][ts]
 
 [home]: WikiOnto
 [htu]: How-to-Use
@@ -24,3 +25,4 @@
 [wl]: Wikipedias-Lists
 [test]: Testing
 [fc]: Further-Considerations
+[ts]: Technical-Considerations
