@@ -11,8 +11,6 @@ TODO (see mine folder)
 
 ## Wikipedia Dumps
 
-### Categories
-
 1. Download dumps here https://dumps.wikimedia.org/enwiki/
 2. For extracting articles and categories under certain root categories, you will need the 'page.sql' and the 'categorylinks.sql' dumps.
 * 1. Load the SQL dumps into a mysql database _(Beware: Follow the advice at https://stackoverflow.com/questions/30387731/loading-enwiki-latest-categorylinks-sql-into-mysql for better performance when loading the dumps. For Windows, you might want to install Windows-grep and cygwin.)_
