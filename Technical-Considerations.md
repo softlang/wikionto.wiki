@@ -1,13 +1,36 @@
 # How to access Articles?
 
-For every task, we present a possible very different way on how to mine Wikipedia's taxonomy and then the parts like title, Infobox, summary.
+For every task, we present a possible very different way on how to mine Wikipedia's taxonomy and then the parts like title, Infobox, summary. Note that this text rather represents an opinion. There is no evaluation provided that supports this technical discussion, but you might see a lot of people discussing in these directions at stackoverflow, etc.
 
 ## Wikipedia API
-TODO
+
+I do not want to go into accessing through Wikipedia API. It is the most restricted way, because whenever you want to access an article's content, you have to post a HTTP Request. When you read the documentation etc., you find out that requesting a small amount (like < 500) is okay, but you should not request more. Imagine every Wikipedia Researcher posting many requests all the time...
 
 ## Dbpedia SPARQL Endpoint
 
-TODO (see mine folder)
+For Python, SPARQLWrapper is a good way of accessing SPARQL endpoints.
+
+``` 
+from SPARQLWrapper import SPARQLWrapper, JSON
+sparql = SPARQLWrapper('http://dbpedia.org/sparql')
+sparql.setReturnFormat(JSON)
+
+# Here is an example query, you may want to use. It returns all articles at from a depth of 0 to a depth of 5 into the subcategory tree from Computer_languages.
+query = """
+    SELECT DISTINCT ?article where {
+        ?article dct:subject/skos:broader{0,5} http://dbpedia.org/resource/Category:Computer_languages.
+    }
+    ORDER BY ASC(?article)
+    """
+sparql.setQuery(query)
+res = sparql.query()
+```
+
+While this is a comfortable way to access some important content, like the summary of every article and the names of the templates that are being used, it has its limitations. 
+
+1. Whenever you want to get more than 10.000 results you have to work with offsets and subqueries. The Endpoint only returns 10.000 results. This is still an okay thing to do, but even this way has its limitations.
+2. You might want to be lazy and let the endpoint extract all articles in your scope using the example query from above. When you set the maximum depth to a larger number (>12 I think... Haven't tested in a while.), the endpoint will go out of memory. Then, you might want to come up with more complex solutions like extracting subcategories from a front. In our case, we ended up with really bad performance, because we again had to post thousands of requests to the endpoint. Use the dump for big data processing.
+
 
 ## Wikipedia Dumps
 
