@@ -42,4 +42,6 @@ While this is a comfortable way to access some important content, like the summa
 * 4. If you want to read the CSVs using Python's csv module, read the advice here as you will encounter weird quotes inside titles: https://stackoverflow.com/questions/23897193/handling-escaped-quotes-with-pythons-csv-reader
 3. For mining article texts, download the pages-articles-multistream.xml
 * 1. From here on, it's a free choice in what format you want to work. I chose to proceed working in csv format. Beware here, as the combination ',"' that is apparent in some articles may mess up your CSV processing. 
-* 2. WikiOnto scripts check whether the article is in the scope and then extracts the text.
+* 2. WikiOnto scripts check whether the article is in the scope and then extracts the text. 
+
+(Side Note: One might think that the abstract dumps for Yahoo at (e.g., https://dumps.wikimedia.org/enwiki/20180901/) available online are useful. One has to be careful when using them, because many of them still contain template fragments, where templates were not properly resolved.)
