@@ -43,5 +43,6 @@ While this is a comfortable way to access some important content, like the summa
 3. For mining article texts, download the pages-articles-multistream.xml
 * 1. From here on, it's a free choice in what format you want to work. I chose to proceed working in csv format. Beware here, as the combination ',"' that is apparent in some articles may mess up your CSV processing. 
 * 2. WikiOnto scripts check whether the article is in the scope and then extracts the text. 
+* 3. Mind the notice from the dumps page: The 7zip decoder on Windows is known to have problems with some bz2-format files for larger wikis; we recommend the use of bzip2 for Windows for these cases. 
 
 (Side Note: One might think that the abstract dumps for Yahoo at (e.g., https://dumps.wikimedia.org/enwiki/20180901/) available online are useful. One has to be careful when using them, because many of them still contain template fragments, where templates were not properly resolved.)
