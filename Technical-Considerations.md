@@ -34,7 +34,7 @@ While this is a comfortable way to access some important content, like the summa
 
 ## Wikipedia Dumps
 
-1. Download dumps here https://dumps.wikimedia.org/enwiki/
+1. Download dumps here https://dumps.wikimedia.org/enwiki/ or from mirrors for better download speed, e.g., ftp://ftp.acc.umu.se/mirror/wikimedia.org/dumps/enwiki/20190220/
 2. For extracting articles and categories under certain root categories, you will need the 'page.sql' and the 'categorylinks.sql' dumps.
 * 1. Load the SQL dumps into a mysql database _(Beware: Follow the advice at https://stackoverflow.com/questions/30387731/loading-enwiki-latest-categorylinks-sql-into-mysql for better performance when loading the dumps. For Windows, you might want to install Windows-grep and cygwin.)_
 * 2. You can join the tables on categorylinks.cl_from = page.page_id _(as advised here: https://stackoverflow.com/questions/4789843/a-sql-query-that-acquires-the-list-of-categories-given-a-page-title-from-wikiped)_
