@@ -1,16 +1,6 @@
 # WikiOnto
 * [How to use][htu]
 * [Seeds][seed]
-* Indicators
-  * [Categories][cat]
-  * [URL Pattern][up]
-  * [Infoboxes][inf]
-  * Summary-based
-    * [Keywords][kw]
-    * [Part-of-Speech][pos]
-  * [Wikipedia's Lists][wl]
-* Evaluation
-  * [Testing][test]
 * [Further Considerations][fc]
 * [Technical Considerations][ts]
 
