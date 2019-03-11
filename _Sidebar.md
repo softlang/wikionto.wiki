@@ -2,6 +2,7 @@
 * [How to use][htu]
 * [Seeds][seed]
 * [Technical Considerations][ts]
+* [Survey][surv]
 
 [home]: WikiOnto
 [htu]: How-to-Use
@@ -15,3 +16,4 @@
 [test]: Testing
 [fc]: Further-Considerations
 [ts]: Technical-Considerations
+[surv]: Survey
