@@ -1,7 +1,6 @@
 # WikiOnto
 * [How to use][htu]
 * [Seeds][seed]
-* [Further Considerations][fc]
 * [Technical Considerations][ts]
 
 [home]: WikiOnto
