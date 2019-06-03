@@ -10,9 +10,12 @@
 
 Be careful when inspecting other scripts. Many scripts explore indication directly in an active learning manner.
 
-Having the titles as keys of article dictionaries allows convenient querying in the Python Console of Pycharm. For example: Get all articles with 'language' as the retrieved hypernym:
+Having the titles as keys of article dictionaries allows convenient querying in the Python Console of Pycharm. For example: 
 ```
 from data import load_articledict`
 ad = load_articledict()
-[a for a in articledict if "COPHypernym" in ad[a] and "language" in ad[a]["COPHypernym"]]
+# Get all articles with 'language' as the retrieved hypernym:
+[a for a in ad if "COPHypernym" in ad[a] and "language" in ad[a]["COPHypernym"]]
+# Get all articles classified as relevant for software languages.
+[l for l,ld in ad.items() if ld["Class"]=='1']
 ```
