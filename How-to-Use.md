@@ -1,3 +1,5 @@
+## Reproduce the Dataset
+
 * Required technology: 
   * Too many to list here, inspect the below referenced files. 
   * Download Stanford Core NLP: https://stanfordnlp.github.io/CoreNLP/index.html#download. You need to run a CoreNLP Server for reproducing results.
@@ -10,6 +12,7 @@
 
 Be careful when inspecting other scripts. Many scripts explore indication directly in an active learning manner.
 
+## Querying the Dataset
 Having the titles as keys of article dictionaries allows convenient querying in the Python Console of Pycharm. For example: 
 ```
 from data import load_articledict`
